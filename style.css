@@ -1,0 +1,130 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  padding: 20px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.inputBox {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  background-color: #2e2e2e;
+  width: fit-content;
+  margin: 0 auto 20px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  box-shadow: 6px 8px 12px rgba(0, 0, 0, 0.1);
+}
+
+#taskInput {
+  width: 300px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+  box-shadow: inset 2px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+#addTaskButton {
+  padding: 10px 20px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+#addTaskButton:hover {
+  background-color: #218838;
+}
+
+#addTaskButton:active {
+  background-color: #218838;
+  box-shadow: inset 2px 2px 5px rgba(0, 0, 0, 0.1);
+  transform: scale(0.94);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.kanban-board {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.column {
+  flex: 1;
+  background-color: #e9ecef;
+  padding: 15px;
+  margin-top: 30px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  min-height: 400px;
+}
+
+.column h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 15px;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.taskList {
+  list-style-type: none;
+  padding: 0;
+  min-height: 100px;
+}
+
+.task {
+  display: flex;
+  justify-content: space-between;
+  background-color: #fff;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 5px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+  cursor: move;
+  transition: background 0.3s;
+  font-weight: bold;
+}
+
+.task.dragging {
+  opacity: 0.5;
+}
+
+.delete-btn {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  padding: 5px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.2s ease;
+}
+
+.delete-btn:hover {
+  background-color: #c82333;
+}
+
